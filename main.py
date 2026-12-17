@@ -5,12 +5,12 @@ believable and sayable to a manager, to $MAKEFUN_OUTPUT_DIR/entry.txt
 (default /output) and prints it. The line was picked from a
 32-candidate pool across eight premise clusters, prescreened with a
 local selector; five finalists are committed as successive revisions,
-champion last. This revision: 1, toddler pancake toll.
+champion last. This revision: 2, nine years of nodding debt.
 """
 
 import os
 
-LINE = "My neighbor's toddler hid my shoe, then charged me one pancake to reveal it was under her other shoe."
+LINE = "After nine years of nodding at the same neighbor, today he said hello and we owed nine years of chat."
 
 
 def main() -> None:
