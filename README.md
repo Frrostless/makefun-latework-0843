@@ -10,7 +10,7 @@ pool across eight premise clusters, prescreened with a local
 selector; five finalists are committed as successive revisions,
 champion last.
 
-Current revision: 3 (line length 104 characters).
+Current revision: 4 (line length 108 characters).
 
 ## Run it
 
