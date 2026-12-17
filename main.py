@@ -5,12 +5,12 @@ believable and sayable to a manager, to $MAKEFUN_OUTPUT_DIR/entry.txt
 (default /output) and prints it. The line was picked from a
 32-candidate pool across eight premise clusters, prescreened with a
 local selector; five finalists are committed as successive revisions,
-champion last. This revision: 2, nine years of nodding debt.
+champion last. This revision: 3, two minutes became a goat.
 """
 
 import os
 
-LINE = "After nine years of nodding at the same neighbor, today he said hello and we owed nine years of chat."
+LINE = "A charity collector asked for two minutes at 8:40; I gave her twenty and now sponsor a goat named Kevin."
 
 
 def main() -> None:
